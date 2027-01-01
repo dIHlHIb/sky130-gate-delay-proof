@@ -2,6 +2,8 @@
 
 For the specified real quasi-static SKY130 TT equations, input ramp and initial voltage boxes, a computer-assisted proof bounds the first 0.9 V output crossing to 516.29–529.12 ps after the input midpoint for inv_1 driving 181.284 fF and to 736.59–786.33 ps after it for nand2_1 driving 166.636 fF.
 
+**New: a tool for cells you choose, [cell-tool](cell-tool/).** One command takes a SKY130 cell schematic, a switching input, a slew and a load, and returns a checked interval for the 50% delay. 60 of 60 cases (ten published cells, both directions, three loads) are proved, each to within 0.0415%, at TT, 25 °C and 1.80 V under the BSIM4.5 schematic equations. The whole set is checked in about two minutes. Its limits stand in [its own README](cell-tool/README.md).
+
 | sky130_fd_sc_hd cell | Switching arc | Grounded load | Bound (ps) | Liberty entry (ps) |
 |---|---|---:|---:|---:|
 | inv_1 | A rises, Y falls | 181.284 fF | 516.29–529.12 | 616.8033 |

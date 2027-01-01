@@ -1,0 +1,22 @@
+cell cases max_width_pct solve_s check_s max_native_footprint_B fine_inside
+inv_1 6 0.0076081 5.123 2.525 2244920 6
+inv_2 6 0.0110236 8.511 5.535 2228536 6
+buf_1 6 0.0167515 11.204 6.285 2244920 6
+nand2_1 6 0.0313912 8.810 6.208 2244920 6
+nor2_1 6 0.0146677 9.095 5.922 2244920 6
+nand3_1 6 0.0058838 36.188 27.385 2244920 6
+nor3_1 6 0.0059751 31.290 25.880 2244920 6
+a21oi_1 6 0.0128972 13.666 11.588 2277688 6
+o21ai_1 6 0.0277087 11.946 10.242 2244920 6
+a22oi_1 6 0.0414960 21.914 14.467 2261304 6
+all 60 0.0414960 157.748 116.036 2277688 60
+lower_ps min 14.822721 certs/inv_2-rise-2.hd max 1256.365544 certs/a22oi_1-fall-6.hd
+width_ps min 0.000790 certs/inv_1-fall-4.hd max 0.097660 certs/buf_1-rise-6.hd
+width_pct_of_lower min 0.0000691 certs/inv_1-fall-6.hd max 0.0414960 certs/a22oi_1-rise-2.hd
+mid_minus_lib_pct_of_lib min -45.86313 certs/o21ai_1-rise-2.hd max 16.59853 certs/inv_1-fall-6.hd
+dc_error_V min 8.88288652624709e-16 certs/nand2_1-rise-2.hd max 9.57708326571094e-16 certs/nand3_1-fall-2.hd
+min_schur_gap min 0.423163467737762 certs/a21oi_1-rise-2.hd max 0.999821311941092 certs/inv_1-rise-6.hd
+steps min 645 certs/inv_2-rise-2.hd max 14565 certs/nor3_1-fall-6.hd
+total steps 188251
+library above / below / inside 49 11 0
+max abs step change ps 0.000529597

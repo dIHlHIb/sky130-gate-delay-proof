@@ -32,7 +32,7 @@ def inventory():
     assert wanted.keys() == FILES, "Unexpected manifest contents"
     actual = {}
     for f in ROOT.rglob("*"):
-        if f.relative_to(ROOT).parts[0] == ".git":  # Git's own folder in a clone is never read
+        if f.relative_to(ROOT).parts[0] in (".git", "cell-tool"):  # Git's own folder; cell-tool has its own manifest and replay
             continue
         if f.is_symlink() or (f != DATA and not f.is_file()):
             raise SystemExit("Unexpected entry " + str(f.relative_to(ROOT)))

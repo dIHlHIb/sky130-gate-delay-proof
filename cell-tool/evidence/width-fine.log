@@ -1,0 +1,143 @@
+ACCEPT 241726854 241798738 dc_V=8.8828895703544e-16 gap=0.998753757723671 vmin=0 vmax=1.83153029027481 speed=1.86771894501963 max_rhoV=0.000725361147848535 max_signalV=0.0001 at_tick=266798738 records=5003 seconds=0.798418083 rss_B=2506752 footprint_B=1720632 file=demo/w650997-fine.hd
+sky130_fd_sc_hd__inv_1 tt_025C_1v80 a:rise  -> y:fall slew_ps=10 load_fF=25.4232 bins=n98,p89
+PROVED [80.580539, 80.580629] ps  sha256=b49cdd61b35cf4b666c5559afcc3c320672fa14d4c70e05e59d874d5ba6c49ed
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd sky130_fd_sc_hd__inv_1, schematic dfc5a35de9ca9612ced416c58eda7dbe20bc0dbfb8c480a220528c9a5bae86e9
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91528e-12
+
+
+No. of Data Rows : 4893
+t_i                 =  8.333333333333335e-12
+t_o                 =  8.891388973267243e-11
+y0 = 1.7999999932496051e+00
+ngspice-47 done
+
+ngspice ps 80.5805563993391 bins ['n98', 'p89'] inside displayed window True
+ACCEPT 241726854 241798738 dc_V=8.882889576603e-16 gap=0.998753757747091 vmin=0 vmax=1.83153018981299 speed=1.86771660753011 max_rhoV=0.000725361314038475 max_signalV=0.0001 at_tick=266798738 records=5003 seconds=0.797767333 rss_B=2506752 footprint_B=1720632 file=demo/w650999-fine.hd
+sky130_fd_sc_hd__inv_1 tt_025C_1v80 a:rise  -> y:fall slew_ps=10 load_fF=25.4232 bins=n98,p89
+PROVED [80.579447, 80.579536] ps  sha256=55748e3f8a0505532b2f1570bacb8ee68ea771efa9b3ff268b5e95bc25da2912
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd sky130_fd_sc_hd__inv_1, schematic 89dc4c7453ada1daa5dd42bb8e9d048a423c0c4271eb12adc477e4a375a9eead
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91529e-12
+
+
+No. of Data Rows : 4893
+t_i                 =  8.333333333333335e-12
+t_o                 =  8.891279821530106e-11
+y0 = 1.7999999932495672e+00
+ngspice-47 done
+
+ngspice ps 80.57946488196772 bins ['n98', 'p89'] inside displayed window True
+ACCEPT 243164534 243236418 dc_V=8.88288625883413e-16 gap=0.998753757813699 vmin=0 vmax=1.83159407586211 speed=1.86730819393163 max_rhoV=0.000725328860105441 max_signalV=0.0001 at_tick=268236418 records=5023 seconds=0.801408458 rss_B=2506752 footprint_B=1720632 file=demo/w651001-fine.hd
+sky130_fd_sc_hd__inv_1 tt_025C_1v80 a:rise  -> y:fall slew_ps=10 load_fF=25.4232 bins=n89,p89
+PROVED [81.064387, 81.064470] ps  sha256=bc19105c76fe671b1d78ba77fdae8a4d7d5b7ead936ff7b78150e000209c6d32
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd sky130_fd_sc_hd__inv_1, schematic b74b7188e0b4eb5f3805e848733931192fe70b7003575f82fe7721b16cddfb55
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.5e-07
+       wmax                 1e-06               7.4e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.90956e-12
+
+
+No. of Data Rows : 4893
+t_i                 =  8.333333333333335e-12
+t_o                 =  8.939774326838882e-11
+y0 = 1.7999999932698285e+00
+ngspice-47 done
+
+ngspice ps 81.06440993505548 bins ['n89', 'p89'] inside displayed window True
+width_nm N_card lower_ps upper_ps ngspice_ps inside
+650.997 n98 80.580539 80.580629 80.580556399 True
+650.999 n98 80.579447 80.579536 80.579464882 True
+651.001 n89 81.064387 81.064470 81.064409935 True
+change in ps -0.001182 -0.001003
+change in ps 0.484851 0.485023
+proved separated from control True
+proved middle minimum True

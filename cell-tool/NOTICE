@@ -1,0 +1,20 @@
+SkyWater SKY130 circuit and model data
+Copyright 2020 The SkyWater PDK Authors
+Apache License, Version 2.0. See data/LICENSE.
+
+The inputs under data/ are unmodified file contents with shortened names.
+demo/resized.spice is a marked modification of the inverter schematic.
+edge.py generates temporary copies of the model decks with the order of
+declarations reversed. bind.py specializes model parameters in memory.
+The Apache terms apply to the SkyWater material. The tool's own code and text
+are under the MIT License, see LICENSE. No simulator source or binary is distributed.
+See SOURCES.md for the underlying projects and the changes to earlier work.
+The three w*.spice files under demo/ modify only the N width of inv_1.
+
+BSIM4.5.0 equations
+Copyright 2005 Regents of the University of California. All rights reserved.
+The device headers transcribe equations from the BSIM4.5.0 source, developed
+by the UC Berkeley BSIM Research Group (Weidong Liu, Xuemei Xi, Mohan Dunga,
+Ali Niknejad, Chenming Hu). That source is provided as is, without warranty.
+Its terms permit modification and redistribution with this acknowledgment and
+copyright notice, and without charge for the University's code itself.

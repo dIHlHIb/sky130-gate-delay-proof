@@ -1,0 +1,3 @@
+marked slabs 250 of 3069
+early release check: NOT_PROVED lost pair invariant at_tick=109848636 records=2820
+remove entirely check: NOT_PROVED signal escape at_tick=125476620 records=2924

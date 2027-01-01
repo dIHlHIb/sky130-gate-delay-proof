@@ -1,0 +1,5 @@
+PROPOSAL 120642001 120837001 at_tick=165837001 records=1024 seconds=0.230640916 rss_B=2981888 footprint_B=2195768 file=demo/<temporary>/proposal.hd
+ACCEPT 120642001 120837001 dc_V=8.88288612616597e-16 gap=0.98979550095127 vmin=0 vmax=1.86595047877222 speed=2.70047253353519 max_rhoV=0.00116562102158994 max_signalV=0.0001 at_tick=165837001 records=1024 seconds=0.166787875 rss_B=2506752 footprint_B=1720632 file=demo/<temporary>/proposal.hd
+sky130_fd_sc_hd__modified_inv tt_025C_1v80 a:rise  -> y:fall slew_ps=18 load_fF=10 bins=n89,p89
+PROVED [40.237352, 40.238966] ps  sha256=5947da289f7778485dd9077419ae4c7e2cfae23ec801417d44515f194e590615
+Certificate demo/resized.hd

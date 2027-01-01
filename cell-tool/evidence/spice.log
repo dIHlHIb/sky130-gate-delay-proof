@@ -1,0 +1,3667 @@
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd comparisons
+
+START inv_1-rise-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_1-rise-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91001e-12
+
+
+No. of Data Rows : 731
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.724798525944015e-11
+y0 = 1.7999999932681956e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91001e-12
+
+
+No. of Data Rows : 2855
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.724822145190986e-11
+y0 = 1.7999999932681956e+00
+STOP inv_1-rise-2
+START inv_1-rise-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_1-rise-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91001e-12
+
+
+No. of Data Rows : 1788
+t_i                 =  8.333333333333335e-12
+t_o                 =  8.946103854661445e-11
+y0 = 1.7999999932681956e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91001e-12
+
+
+No. of Data Rows : 7093
+t_i                 =  8.333333333333335e-12
+t_o                 =  8.946136588849660e-11
+y0 = 1.7999999932681956e+00
+STOP inv_1-rise-4
+START inv_1-rise-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_1-rise-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91001e-12
+
+
+No. of Data Rows : 9308
+t_i                 =  8.333333333333335e-12
+t_o                 =  5.309672002169548e-10
+y0 = 1.7999999932681956e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91001e-12
+
+ Reference value :  7.26408e-10
+No. of Data Rows : 37173
+t_i                 =  8.333333333333335e-12
+t_o                 =  5.309675446080571e-10
+y0 = 1.7999999932681956e+00
+STOP inv_1-rise-6
+START inv_1-fall-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_1-fall-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+
+No. of Data Rows : 930
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.641368231617249e-11
+y0 = 2.6765776034191113e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+
+No. of Data Rows : 3654
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.641404832933191e-11
+y0 = 2.6765776034191113e-09
+STOP inv_1-fall-2
+START inv_1-fall-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_1-fall-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+
+No. of Data Rows : 2730
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.917605599374897e-10
+y0 = 2.6765776034191113e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+
+No. of Data Rows : 10854
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.917610299607880e-10
+y0 = 2.6765776034191113e-09
+STOP inv_1-fall-4
+START inv_1-fall-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_1-fall-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+ Reference value :  7.53068e-10
+No. of Data Rows : 15420
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.219062147882236e-09
+y0 = 2.6765776034191113e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+ Reference value :  7.18103e-10
+No. of Data Rows : 61614
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.219062658660936e-09
+y0 = 2.6765776034191113e-09
+STOP inv_1-fall-6
+START inv_2-rise-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_2-rise-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82005e-12
+
+
+No. of Data Rows : 641
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.315660847892331e-11
+y0 = 1.7999999932681885e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82005e-12
+
+
+No. of Data Rows : 2494
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.315679328595919e-11
+y0 = 1.7999999932681885e+00
+STOP inv_2-rise-2
+START inv_2-rise-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_2-rise-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82005e-12
+
+
+No. of Data Rows : 1418
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.126584057318177e-11
+y0 = 1.7999999932681885e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82005e-12
+
+ Reference value :  5.55338e-11
+No. of Data Rows : 5613
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.126616139955168e-11
+y0 = 1.7999999932681885e+00
+STOP inv_2-rise-4
+START inv_2-rise-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_2-rise-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82005e-12
+
+ Reference value :  4.30130e-10
+No. of Data Rows : 8268
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.868705427768188e-10
+y0 = 1.7999999932681885e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82005e-12
+
+ Reference value :  4.24383e-10
+No. of Data Rows : 33013
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.868708868843754e-10
+y0 = 1.7999999932681885e+00
+STOP inv_2-rise-6
+START inv_2-fall-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_2-fall-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+
+No. of Data Rows : 810
+t_i                 =  8.333333333333335e-12
+t_o                 =  3.674752888627594e-11
+y0 = 2.6765775653649336e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+
+No. of Data Rows : 3174
+t_i                 =  8.333333333333335e-12
+t_o                 =  3.674790421730712e-11
+y0 = 2.6765775653649336e-09
+STOP inv_2-fall-2
+START inv_2-fall-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_2-fall-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+
+No. of Data Rows : 2350
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.493734441764405e-10
+y0 = 2.6765775653649336e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+ Reference value :  3.68488e-11
+No. of Data Rows : 9335
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.493738995510552e-10
+y0 = 2.6765775653649336e-09
+STOP inv_2-fall-4
+START inv_2-fall-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd inv_2-fall-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+ Reference value :  7.78442e-11
+No. of Data Rows : 15500
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.116471166050696e-09
+y0 = 2.6765775653649336e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+ Reference value :  2.65948e-10 Reference value :  9.57723e-10 Reference value :  1.53777e-09
+No. of Data Rows : 61935
+t_i                 =  8.333333333333337e-12
+t_o                 =  1.116471675941591e-09
+y0 = 2.6765775653649336e-09
+STOP inv_2-fall-6
+START buf_1-rise-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd buf_1-rise-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               7.5e-07               4.2e-07               7.5e-07               4.2e-07
+       wmax               7.9e-07               5.2e-07               7.9e-07               5.2e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                2.57049e-09
+vsig#branch                                  0
+vdd#branch                        -3.79786e-12
+
+
+No. of Data Rows : 1409
+t_i                 =  8.333333333333335e-12
+t_o                 =  6.528096088919184e-11
+y0 = 2.5704935103980244e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                2.57049e-09
+vsig#branch                                  0
+vdd#branch                        -3.79786e-12
+
+
+No. of Data Rows : 5573
+t_i                 =  8.333333333333335e-12
+t_o                 =  6.528104629575241e-11
+y0 = 2.5704935103980244e-09
+STOP buf_1-rise-2
+START buf_1-rise-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd buf_1-rise-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               7.5e-07               4.2e-07               7.5e-07               4.2e-07
+       wmax               7.9e-07               5.2e-07               7.9e-07               5.2e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                2.57049e-09
+vsig#branch                                  0
+vdd#branch                        -3.79786e-12
+
+
+No. of Data Rows : 3371
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.098825208057968e-10
+y0 = 2.5704935103980244e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                2.57049e-09
+vsig#branch                                  0
+vdd#branch                        -3.79786e-12
+
+
+No. of Data Rows : 13413
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.098826913047252e-10
+y0 = 2.5704935103980244e-09
+STOP buf_1-rise-4
+START buf_1-rise-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd buf_1-rise-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               7.5e-07               4.2e-07               7.5e-07               4.2e-07
+       wmax               7.9e-07               5.2e-07               7.9e-07               5.2e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                2.57049e-09
+vsig#branch                                  0
+vdd#branch                        -3.79786e-12
+
+
+No. of Data Rows : 15861
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.125116083035540e-09
+y0 = 2.5704935103980244e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                2.57049e-09
+vsig#branch                                  0
+vdd#branch                        -3.79786e-12
+
+ Reference value :  2.54722e-10 Reference value :  9.08522e-10 Reference value :  1.51652e-09
+No. of Data Rows : 63373
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.125116245749399e-09
+y0 = 2.5704935103980244e-09
+STOP buf_1-rise-6
+START buf_1-fall-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd buf_1-fall-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               7.5e-07               4.2e-07               7.5e-07               4.2e-07
+       wmax               7.9e-07               5.2e-07               7.9e-07               5.2e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.79784e-12
+
+
+No. of Data Rows : 1450
+t_i                 =  8.333333333333335e-12
+t_o                 =  6.412326935711247e-11
+y0 = 1.7999999907025457e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.79784e-12
+
+ Reference value :  1.00786e-10
+No. of Data Rows : 5734
+t_i                 =  8.333333333333335e-12
+t_o                 =  6.412359830706264e-11
+y0 = 1.7999999907025457e+00
+STOP buf_1-fall-2
+START buf_1-fall-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd buf_1-fall-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               7.5e-07               4.2e-07               7.5e-07               4.2e-07
+       wmax               7.9e-07               5.2e-07               7.9e-07               5.2e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.79784e-12
+
+
+No. of Data Rows : 2528
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.285684688218440e-10
+y0 = 1.7999999907025457e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.79784e-12
+
+ Reference value :  9.09360e-11
+No. of Data Rows : 10054
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.285688513594907e-10
+y0 = 1.7999999907025457e+00
+STOP buf_1-fall-4
+START buf_1-fall-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd buf_1-fall-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               7.5e-07               4.2e-07               7.5e-07               4.2e-07
+       wmax               7.9e-07               5.2e-07               7.9e-07               5.2e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.79784e-12
+
+ Reference value :  6.88483e-10
+No. of Data Rows : 9148
+t_i                 =  8.333333333333335e-12
+t_o                 =  5.265748851355124e-10
+y0 = 1.7999999907025457e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.79784e-12
+
+ Reference value :  4.75411e-10
+No. of Data Rows : 36534
+t_i                 =  8.333333333333335e-12
+t_o                 =  5.265752754883043e-10
+y0 = 1.7999999907025457e+00
+STOP buf_1-fall-6
+START nand2_1-rise-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand2_1-rise-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               6.4e-07               9.4e-07               9.4e-07
+       wmax               6.5e-07               6.5e-07                 1e-06                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91005e-12
+
+
+No. of Data Rows : 889
+t_i                 =  8.333333333333335e-12
+t_o                 =  3.658019701973704e-11
+y0 = 1.7999999932681880e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91005e-12
+
+
+No. of Data Rows : 3494
+t_i                 =  8.333333333333335e-12
+t_o                 =  3.658038682908151e-11
+y0 = 1.7999999932681880e+00
+STOP nand2_1-rise-2
+START nand2_1-rise-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand2_1-rise-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               6.4e-07               9.4e-07               9.4e-07
+       wmax               6.5e-07               6.5e-07                 1e-06                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91005e-12
+
+
+No. of Data Rows : 2397
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.286517657073143e-10
+y0 = 1.7999999932681880e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91005e-12
+
+ Reference value :  1.38893e-11
+No. of Data Rows : 9534
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.286520415453576e-10
+y0 = 1.7999999932681880e+00
+STOP nand2_1-rise-4
+START nand2_1-rise-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand2_1-rise-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               6.4e-07               9.4e-07               9.4e-07
+       wmax               6.5e-07               6.5e-07                 1e-06                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91005e-12
+
+
+No. of Data Rows : 12877
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.639485188282344e-10
+y0 = 1.7999999932681880e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91005e-12
+
+ Reference value :  2.96532e-10 Reference value :  9.30507e-10
+No. of Data Rows : 51454
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.639488142570435e-10
+y0 = 1.7999999932681880e+00
+STOP nand2_1-rise-6
+START nand2_1-fall-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand2_1-fall-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               6.4e-07               9.4e-07               9.4e-07
+       wmax               6.5e-07               6.5e-07                 1e-06                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+
+No. of Data Rows : 1000
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.829169963628101e-11
+y0 = 1.0706310219688611e-08
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+
+No. of Data Rows : 3934
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.829205584426810e-11
+y0 = 1.0706310219688611e-08
+STOP nand2_1-fall-2
+START nand2_1-fall-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand2_1-fall-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               6.4e-07               9.4e-07               9.4e-07
+       wmax               6.5e-07               6.5e-07                 1e-06                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+
+No. of Data Rows : 2850
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.852008723301178e-10
+y0 = 1.0706310219688611e-08
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+ Reference value :  1.34030e-11
+No. of Data Rows : 11334
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.852013584042984e-10
+y0 = 1.0706310219688611e-08
+STOP nand2_1-fall-4
+START nand2_1-fall-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand2_1-fall-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               6.4e-07               9.4e-07               9.4e-07
+       wmax               6.5e-07               6.5e-07                 1e-06                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+
+No. of Data Rows : 15580
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.125134733012461e-09
+y0 = 1.0706310219688611e-08
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27058e-12
+
+ Reference value :  2.53201e-10 Reference value :  9.02001e-10 Reference value :  1.54903e-09
+No. of Data Rows : 62254
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.125135258015553e-09
+y0 = 1.0706310219688611e-08
+STOP nand2_1-fall-6
+START nor2_1-rise-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor2_1-rise-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82003e-12
+
+
+No. of Data Rows : 703
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.605374100643578e-11
+y0 = 1.7999999730727541e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82003e-12
+
+
+No. of Data Rows : 2735
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.605397814398328e-11
+y0 = 1.7999999730727541e+00
+STOP nor2_1-rise-2
+START nor2_1-rise-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor2_1-rise-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82003e-12
+
+
+No. of Data Rows : 1298
+t_i                 =  8.333333333333335e-12
+t_o                 =  6.233836655713674e-11
+y0 = 1.7999999730727541e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82003e-12
+
+
+No. of Data Rows : 5133
+t_i                 =  8.333333333333335e-12
+t_o                 =  6.233872593971000e-11
+y0 = 1.7999999730727541e+00
+STOP nor2_1-rise-4
+START nor2_1-rise-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor2_1-rise-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82003e-12
+
+
+No. of Data Rows : 4568
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.623777482037339e-10
+y0 = 1.7999999730727541e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82003e-12
+
+ Reference value :  4.48484e-10
+No. of Data Rows : 18213
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.623781298558635e-10
+y0 = 1.7999999730727541e+00
+STOP nor2_1-rise-6
+START nor2_1-fall-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor2_1-fall-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+
+No. of Data Rows : 1389
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.427302350431767e-11
+y0 = 2.6765776134337009e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+
+No. of Data Rows : 5494
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.427318560010451e-11
+y0 = 2.6765776134337009e-09
+STOP nor2_1-fall-2
+START nor2_1-fall-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor2_1-fall-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+
+No. of Data Rows : 3649
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.513919773789097e-10
+y0 = 2.6765776134337009e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+
+No. of Data Rows : 14534
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.513922201247193e-10
+y0 = 2.6765776134337009e-09
+STOP nor2_1-fall-4
+START nor2_1-fall-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor2_1-fall-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+
+No. of Data Rows : 16139
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.222555084081533e-09
+y0 = 2.6765776134337009e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63527e-12
+
+ Reference value :  1.99641e-10 Reference value :  8.21966e-10 Reference value :  1.40309e-09
+No. of Data Rows : 64494
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.222555430889632e-09
+y0 = 2.6765776134337009e-09
+STOP nor2_1-fall-6
+START nand3_1-rise-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand3_1-rise-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91002e-12
+
+
+No. of Data Rows : 1119
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.574246913848041e-11
+y0 = 1.7999999932681883e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91002e-12
+
+
+No. of Data Rows : 4414
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.574262447767309e-11
+y0 = 1.7999999932681883e+00
+STOP nand3_1-rise-2
+START nand3_1-rise-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand3_1-rise-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91002e-12
+
+
+No. of Data Rows : 3037
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.614371096635080e-10
+y0 = 1.7999999932681883e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91002e-12
+
+
+No. of Data Rows : 12094
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.614373649387643e-10
+y0 = 1.7999999932681883e+00
+STOP nand3_1-rise-4
+START nand3_1-rise-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand3_1-rise-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91002e-12
+
+ Reference value :  1.48580e-09
+No. of Data Rows : 15507
+t_i                 =  8.333333333333335e-12
+t_o                 =  9.259440484488474e-10
+y0 = 1.7999999932681883e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.91002e-12
+
+ Reference value :  4.02307e-10 Reference value :  7.93757e-10 Reference value :  1.19396e-09
+No. of Data Rows : 61974
+t_i                 =  8.333333333333335e-12
+t_o                 =  9.259443283431555e-10
+y0 = 1.7999999932681883e+00
+STOP nand3_1-rise-6
+START nand3_1-fall-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand3_1-fall-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.40892e-08
+vsig#branch                                  0
+vdd#branch                        -7.90584e-12
+
+
+No. of Data Rows : 1110
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.927369134379507e-11
+y0 = 2.4089197374802545e-08
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.40892e-08
+vsig#branch                                  0
+vdd#branch                        -7.90584e-12
+
+
+No. of Data Rows : 4374
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.927408709849554e-11
+y0 = 2.4089197374802545e-08
+STOP nand3_1-fall-2
+START nand3_1-fall-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand3_1-fall-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.40892e-08
+vsig#branch                                  0
+vdd#branch                        -7.90584e-12
+
+
+No. of Data Rows : 2930
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.740277750297102e-10
+y0 = 2.4089197374802545e-08
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.40892e-08
+vsig#branch                                  0
+vdd#branch                        -7.90584e-12
+
+
+No. of Data Rows : 11654
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.740282725835580e-10
+y0 = 2.4089197374802545e-08
+STOP nand3_1-fall-4
+START nand3_1-fall-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nand3_1-fall-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07               6.5e-07               6.5e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.40892e-08
+vsig#branch                                  0
+vdd#branch                        -7.90584e-12
+
+
+No. of Data Rows : 14820
+t_i                 =  8.333333333333335e-12
+t_o                 =  9.942711340924546e-10
+y0 = 2.4089197374802545e-08
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.40892e-08
+vsig#branch                                  0
+vdd#branch                        -7.90584e-12
+
+ Reference value :  6.20762e-11 Reference value :  5.03526e-10 Reference value :  9.87901e-10 Reference value :  1.43695e-09
+No. of Data Rows : 59214
+t_i                 =  8.333333333333335e-12
+t_o                 =  9.942716636892248e-10
+y0 = 2.4089197374802545e-08
+STOP nand3_1-fall-6
+START nor3_1-rise-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor3_1-rise-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -5.73007e-12
+
+
+No. of Data Rows : 720
+t_i                 =  8.333333333333337e-12
+t_o                 =  2.552150113230733e-11
+y0 = 1.7999999394136954e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -5.73007e-12
+
+ Reference value :  4.84162e-11
+No. of Data Rows : 2815
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.552175713447933e-11
+y0 = 1.7999999394136954e+00
+STOP nor3_1-rise-2
+START nor3_1-rise-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor3_1-rise-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -5.73007e-12
+
+
+No. of Data Rows : 1148
+t_i                 =  8.333333333333335e-12
+t_o                 =  5.058022589814597e-11
+y0 = 1.7999999394136954e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -5.73007e-12
+
+ Reference value :  5.64847e-11
+No. of Data Rows : 4533
+t_i                 =  8.333333333333335e-12
+t_o                 =  5.058057328626242e-11
+y0 = 1.7999999394136954e+00
+STOP nor3_1-rise-4
+START nor3_1-rise-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor3_1-rise-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -5.73007e-12
+
+ Reference value :  3.08440e-10
+No. of Data Rows : 3118
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.671222243963336e-10
+y0 = 1.7999999394136954e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -5.73007e-12
+
+
+No. of Data Rows : 12413
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.671226048949056e-10
+y0 = 1.7999999394136954e+00
+STOP nor3_1-rise-6
+START nor3_1-fall-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor3_1-fall-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63531e-12
+
+
+No. of Data Rows : 1939
+t_i                 =  8.333333333333335e-12
+t_o                 =  9.672747858497488e-11
+y0 = 2.6765775490442287e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63531e-12
+
+
+No. of Data Rows : 7694
+t_i                 =  8.333333333333335e-12
+t_o                 =  9.672754746592647e-11
+y0 = 2.6765775490442287e-09
+STOP nor3_1-fall-2
+START nor3_1-fall-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor3_1-fall-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63531e-12
+
+
+No. of Data Rows : 4459
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.844879996496900e-10
+y0 = 2.6765775490442287e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63531e-12
+
+ Reference value :  3.08842e-10
+No. of Data Rows : 17774
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.844881268781608e-10
+y0 = 2.6765775490442287e-09
+STOP nor3_1-fall-4
+START nor3_1-fall-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd nor3_1-fall-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07
+       wmax                 1e-06                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63531e-12
+
+
+No. of Data Rows : 16179
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.151745586303785e-09
+y0 = 2.6765775490442287e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                        -2.63531e-12
+
+ Reference value :  4.05663e-11 Reference value :  4.87616e-10 Reference value :  9.60841e-10 Reference value :  1.40329e-09
+No. of Data Rows : 64654
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.151745891565186e-09
+y0 = 2.6765775490442287e-09
+STOP nor3_1-fall-6
+START a21oi_1-rise-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a21oi_1-rise-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82006e-12
+
+
+No. of Data Rows : 712
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.562479342967729e-11
+y0 = 1.7999999730727529e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82006e-12
+
+
+No. of Data Rows : 2775
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.562504381427385e-11
+y0 = 1.7999999730727529e+00
+STOP a21oi_1-rise-2
+START a21oi_1-rise-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a21oi_1-rise-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82006e-12
+
+ Reference value :  8.52398e-11
+No. of Data Rows : 1248
+t_i                 =  8.333333333333335e-12
+t_o                 =  5.815360200409341e-11
+y0 = 1.7999999730727529e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82006e-12
+
+
+No. of Data Rows : 4933
+t_i                 =  8.333333333333335e-12
+t_o                 =  5.815395885516821e-11
+y0 = 1.7999999730727529e+00
+STOP a21oi_1-rise-4
+START a21oi_1-rise-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a21oi_1-rise-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82006e-12
+
+
+No. of Data Rows : 4098
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.286287800306510e-10
+y0 = 1.7999999730727529e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82006e-12
+
+ Reference value :  3.37734e-10
+No. of Data Rows : 16333
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.286291635044606e-10
+y0 = 1.7999999730727529e+00
+STOP a21oi_1-rise-6
+START a21oi_1-fall-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a21oi_1-fall-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                         -2.6353e-12
+
+
+No. of Data Rows : 1769
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.175029324429778e-11
+y0 = 2.6765776052529815e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                         -2.6353e-12
+
+ Reference value :  1.72747e-12
+No. of Data Rows : 7014
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.175047398317431e-11
+y0 = 2.6765776052529815e-09
+STOP a21oi_1-fall-2
+START a21oi_1-fall-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a21oi_1-fall-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                         -2.6353e-12
+
+
+No. of Data Rows : 4119
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.306653554302719e-10
+y0 = 2.6765776052529815e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                         -2.6353e-12
+
+ Reference value :  3.67137e-10
+No. of Data Rows : 16414
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.306656055814548e-10
+y0 = 2.6765776052529815e-09
+STOP a21oi_1-fall-4
+START a21oi_1-fall-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a21oi_1-fall-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                         -2.6353e-12
+
+ Reference value :  3.30501e-10
+No. of Data Rows : 16339
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.058402883521610e-09
+y0 = 2.6765776052529815e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                2.67658e-09
+vsig#branch                                  0
+vdd#branch                         -2.6353e-12
+
+ Reference value :  1.10537e-10 Reference value :  5.73212e-10 Reference value :  1.04229e-09 Reference value :  1.50064e-09
+No. of Data Rows : 65294
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.058403243743581e-09
+y0 = 2.6765776052529815e-09
+STOP a21oi_1-fall-6
+START o21ai_1-rise-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd o21ai_1-rise-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07               6.5e-07                 7e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.90999e-12
+
+
+No. of Data Rows : 989
+t_i                 =  8.333333333333335e-12
+t_o                 =  3.179094784101170e-11
+y0 = 1.7999999898051737e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.90999e-12
+
+
+No. of Data Rows : 3894
+t_i                 =  8.333333333333335e-12
+t_o                 =  3.179115872894224e-11
+y0 = 1.7999999898051737e+00
+STOP o21ai_1-rise-2
+START o21ai_1-rise-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd o21ai_1-rise-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07               6.5e-07                 7e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.90999e-12
+
+
+No. of Data Rows : 1987
+t_i                 =  8.333333333333335e-12
+t_o                 =  8.592759280209250e-11
+y0 = 1.7999999898051737e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.90999e-12
+
+
+No. of Data Rows : 7894
+t_i                 =  8.333333333333335e-12
+t_o                 =  8.592787496234944e-11
+y0 = 1.7999999898051737e+00
+STOP o21ai_1-rise-4
+START o21ai_1-rise-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd o21ai_1-rise-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07               6.5e-07                 7e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.90999e-12
+
+
+No. of Data Rows : 7307
+t_i                 =  8.333333333333335e-12
+t_o                 =  3.789657227549785e-10
+y0 = 1.7999999898051737e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -1.90999e-12
+
+ Reference value :  3.25433e-10
+No. of Data Rows : 29174
+t_i                 =  8.333333333333334e-12
+t_o                 =  3.789660244428101e-10
+y0 = 1.7999999898051737e+00
+STOP o21ai_1-rise-6
+START o21ai_1-fall-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd o21ai_1-fall-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07               6.5e-07                 7e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                9.13169e-09
+vsig#branch                                  0
+vdd#branch                        -4.49539e-12
+
+
+No. of Data Rows : 1138
+t_i                 =  8.333333333333335e-12
+t_o                 =  5.326041739984596e-11
+y0 = 9.1316934398903749e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                9.13169e-09
+vsig#branch                                  0
+vdd#branch                        -4.49539e-12
+
+
+No. of Data Rows : 4494
+t_i                 =  8.333333333333335e-12
+t_o                 =  5.326073899820825e-11
+y0 = 9.1316934398903749e-09
+STOP o21ai_1-fall-2
+START o21ai_1-fall-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd o21ai_1-fall-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07               6.5e-07                 7e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                9.13169e-09
+vsig#branch                                  0
+vdd#branch                        -4.49539e-12
+
+
+No. of Data Rows : 2738
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.671600098857085e-10
+y0 = 9.1316934398903749e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                9.13169e-09
+vsig#branch                                  0
+vdd#branch                        -4.49539e-12
+
+
+No. of Data Rows : 10894
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.671604706587348e-10
+y0 = 9.1316934398903749e-09
+STOP o21ai_1-fall-4
+START o21ai_1-fall-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd o21ai_1-fall-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               6.4e-07               9.4e-07               6.4e-07               6.4e-07               6.4e-07               9.4e-07
+       wmax               6.5e-07                 1e-06               6.5e-07               6.5e-07                 7e-07                 1e-06
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                9.13169e-09
+vsig#branch                                  0
+vdd#branch                        -4.49539e-12
+
+
+No. of Data Rows : 11228
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.769274543410892e-10
+y0 = 9.1316934398903749e-09
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                9.13169e-09
+vsig#branch                                  0
+vdd#branch                        -4.49539e-12
+
+ Reference value :  1.57209e-10 Reference value :  6.01634e-10 Reference value :  1.04438e-09
+No. of Data Rows : 44854
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.769279836399901e-10
+y0 = 9.1316934398903749e-09
+STOP o21ai_1-fall-6
+START a22oi_1-rise-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a22oi_1-rise-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x7:sky130_fd_pr xcell.x6:sky130_fd_pr xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82007e-12
+
+ Reference value :  1.91282e-11
+No. of Data Rows : 990
+t_i                 =  8.333333333333335e-12
+t_o                 =  3.521458430034707e-11
+y0 = 1.7999999730727532e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82007e-12
+
+
+No. of Data Rows : 3894
+t_i                 =  8.333333333333335e-12
+t_o                 =  3.521482446335770e-11
+y0 = 1.7999999730727532e+00
+STOP a22oi_1-rise-2
+START a22oi_1-rise-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a22oi_1-rise-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x7:sky130_fd_pr xcell.x6:sky130_fd_pr xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82007e-12
+
+
+No. of Data Rows : 1977
+t_i                 =  8.333333333333337e-12
+t_o                 =  9.355403719871631e-11
+y0 = 1.7999999730727532e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82007e-12
+
+
+No. of Data Rows : 7854
+t_i                 =  8.333333333333335e-12
+t_o                 =  9.355437215820361e-11
+y0 = 1.7999999730727532e+00
+STOP a22oi_1-rise-4
+START a22oi_1-rise-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a22oi_1-rise-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x7:sky130_fd_pr xcell.x6:sky130_fd_pr xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82007e-12
+
+
+No. of Data Rows : 7487
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.189243278616079e-10
+y0 = 1.7999999730727532e+00
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                           0
+out                                        1.8
+vsig#branch                                  0
+vdd#branch                        -3.82007e-12
+
+ Reference value :  1.46732e-10 Reference value :  4.93607e-10
+No. of Data Rows : 29894
+t_i                 =  8.333333333333335e-12
+t_o                 =  4.189246899859316e-10
+y0 = 1.7999999730727532e+00
+STOP a22oi_1-rise-6
+START a22oi_1-fall-2
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a22oi_1-fall-2
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x7:sky130_fd_pr xcell.x6:sky130_fd_pr xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27048e-12
+
+
+No. of Data Rows : 2130
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.893989891249081e-11
+y0 = 1.0706310235333534e-08
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27048e-12
+
+
+No. of Data Rows : 8454
+t_i                 =  8.333333333333335e-12
+t_o                 =  7.894004020618694e-11
+y0 = 1.0706310235333534e-08
+STOP a22oi_1-fall-2
+START a22oi_1-fall-4
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a22oi_1-fall-4
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x7:sky130_fd_pr xcell.x6:sky130_fd_pr xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27048e-12
+
+
+No. of Data Rows : 4810
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.603230366376783e-10
+y0 = 1.0706310235333534e-08
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27048e-12
+
+ Reference value :  2.13061e-10
+No. of Data Rows : 19174
+t_i                 =  8.333333333333335e-12
+t_o                 =  2.603233581063935e-10
+y0 = 1.0706310235333534e-08
+STOP a22oi_1-fall-4
+START a22oi_1-fall-6
+
+Note: No compatibility mode selected!
+
+
+Circuit: hd a22oi_1-fall-6
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+ Reference value :  0.00000e+00
+No. of Data Rows : 1
+ BSIM4v5 models (Berkeley Short Channel IGFET Model-4)
+      model xcell.x7:sky130_fd_pr xcell.x6:sky130_fd_pr xcell.x5:sky130_fd_pr xcell.x4:sky130_fd_pr xcell.x3:sky130_fd_pr xcell.x2:sky130_fd_pr xcell.x1:sky130_fd_pr xcell.x0:sky130_fd_pr
+
+       lmin               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07               1.5e-07
+       lmax               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07               1.8e-07
+       wmin               9.4e-07               6.4e-07               9.4e-07               6.4e-07               6.4e-07               9.4e-07               9.4e-07               6.4e-07
+       wmax                 1e-06               6.5e-07                 1e-06               6.5e-07               6.5e-07                 1e-06                 1e-06               6.5e-07
+
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27048e-12
+
+ Reference value :  1.39230e-09
+No. of Data Rows : 19750
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.264704533919298e-09
+y0 = 1.0706310235333534e-08
+Doing analysis at TEMP = 25.000000 and TNOM = 27.000000
+
+Using SPARSE 1.3 as Direct Linear Solver
+
+Initial Transient Solution
+--------------------------
+
+Node                                   Voltage
+----                                   -------
+vdd                                        1.8
+in                                         1.8
+out                                1.07063e-08
+vsig#branch                                  0
+vdd#branch                        -5.27048e-12
+
+ Reference value :  1.68886e-10 Reference value :  5.17236e-10 Reference value :  8.67761e-10 Reference value :  1.22111e-09 Reference value :  1.56651e-09 Reference value :  1.91174e-09
+No. of Data Rows : 78934
+t_i                 =  8.333333333333335e-12
+t_o                 =  1.264704948283760e-09
+y0 = 1.0706310235333534e-08
+STOP a22oi_1-fall-6
+ngspice-47 done

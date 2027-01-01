@@ -1,0 +1,15 @@
+PROPOSAL 241726854 241798738 at_tick=266798738 records=5003 seconds=1.092531459 rss_B=2981888 footprint_B=2195768 file=demo/<temporary>/proposal.hd
+ACCEPT 241726854 241798738 dc_V=8.8828895703544e-16 gap=0.998753757723671 vmin=0 vmax=1.83153029027481 speed=1.86771894501963 max_rhoV=0.000725361147848535 max_signalV=0.0001 at_tick=266798738 records=5003 seconds=0.793725125 rss_B=2523136 footprint_B=1737016 file=demo/<temporary>/proposal.hd
+sky130_fd_sc_hd__inv_1 tt_025C_1v80 a:rise  -> y:fall slew_ps=10 load_fF=25.4232 bins=n98,p89
+PROVED [80.580539, 80.580629] ps  sha256=b49cdd61b35cf4b666c5559afcc3c320672fa14d4c70e05e59d874d5ba6c49ed
+Certificate demo/w650997-fine.hd
+PROPOSAL 241726854 241798738 at_tick=266798738 records=5003 seconds=1.094972042 rss_B=2981888 footprint_B=2195768 file=demo/<temporary>/proposal.hd
+ACCEPT 241726854 241798738 dc_V=8.882889576603e-16 gap=0.998753757747091 vmin=0 vmax=1.83153018981299 speed=1.86771660753011 max_rhoV=0.000725361314038475 max_signalV=0.0001 at_tick=266798738 records=5003 seconds=0.795263541 rss_B=2523136 footprint_B=1737016 file=demo/<temporary>/proposal.hd
+sky130_fd_sc_hd__inv_1 tt_025C_1v80 a:rise  -> y:fall slew_ps=10 load_fF=25.4232 bins=n98,p89
+PROVED [80.579447, 80.579536] ps  sha256=55748e3f8a0505532b2f1570bacb8ee68ea771efa9b3ff268b5e95bc25da2912
+Certificate demo/w650999-fine.hd
+PROPOSAL 243164534 243236418 at_tick=268236418 records=5023 seconds=1.094809667 rss_B=2981888 footprint_B=2195768 file=demo/<temporary>/proposal.hd
+ACCEPT 243164534 243236418 dc_V=8.88288625883413e-16 gap=0.998753757813699 vmin=0 vmax=1.83159407586211 speed=1.86730819393163 max_rhoV=0.000725328860105441 max_signalV=0.0001 at_tick=268236418 records=5023 seconds=0.802785583 rss_B=2506752 footprint_B=1720632 file=demo/<temporary>/proposal.hd
+sky130_fd_sc_hd__inv_1 tt_025C_1v80 a:rise  -> y:fall slew_ps=10 load_fF=25.4232 bins=n89,p89
+PROVED [81.064387, 81.064470] ps  sha256=bc19105c76fe671b1d78ba77fdae8a4d7d5b7ead936ff7b78150e000209c6d32
+Certificate demo/w651001-fine.hd

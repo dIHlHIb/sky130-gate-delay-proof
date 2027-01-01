@@ -1,0 +1,46 @@
+inv_1 A:RISE delay offset (ps) incompatible max lower 94.168456 min upper 6.331267
+inv_1 A:FALL delay offset (ps) incompatible max lower 0.793301 min upper -172.354456
+inv_2 A:RISE delay offset (ps) incompatible max lower 66.955828 min upper 3.992179
+inv_2 A:FALL delay offset (ps) incompatible max lower 2.610839 min upper -64.556879
+buf_1 A:RISE delay offset (ps) incompatible max lower 14.789855 min upper -48.249496
+buf_1 A:FALL delay offset (ps) incompatible max lower 87.878948 min upper 19.198231
+nand2_1 A:RISE delay offset (ps) incompatible max lower 107.183592 min upper 8.093502
+nand2_1 A:FALL delay offset (ps) incompatible max lower 3.890119 min upper -67.295508
+nor2_1 B:RISE delay offset (ps) incompatible max lower 35.997705 min upper 5.644632
+nor2_1 B:FALL delay offset (ps) incompatible max lower 4.723578 min upper -126.318821
+nand3_1 A:RISE delay offset (ps) incompatible max lower 127.06071 min upper 14.861846
+nand3_1 A:FALL delay offset (ps) incompatible max lower 11.293254 min upper 10.420143
+nor3_1 C:RISE delay offset (ps) incompatible max lower 31.031951 min upper 7.616241
+nor3_1 C:FALL delay offset (ps) incompatible max lower 20.484063 min upper -52.920292
+a21oi_1 B1:RISE delay offset (ps) incompatible max lower 37.495296 min upper 6.236677
+a21oi_1 B1:FALL delay offset (ps) incompatible max lower 51.982323 min upper 33.592154
+o21ai_1 B1:RISE delay offset (ps) incompatible max lower 108.206704 min upper 19.87611
+o21ai_1 B1:FALL delay offset (ps) incompatible max lower 8.663883 min upper -19.364378
+a22oi_1 B1:RISE delay offset (ps) incompatible max lower 80.74633 min upper 16.21969
+a22oi_1 B1:FALL delay offset (ps) incompatible max lower 80.536536 min upper 51.154821
+delay offset (ps) excluded for 20 of 20 arcs
+inv_1 A:RISE multiplier incompatible max lower 1.3346358228025037 min upper 1.1801829198734095
+inv_1 A:FALL multiplier incompatible max lower 1.0208316095130354 min upper 0.8576440621611763
+inv_2 A:RISE multiplier incompatible max lower 1.2691884402390525 min upper 1.1399202580334742
+inv_2 A:FALL multiplier incompatible max lower 1.0918812539457092 min upper 0.9417429235136792
+buf_1 A:RISE multiplier incompatible max lower 1.259682325863428 min upper 0.9567940973468938
+buf_1 A:FALL multiplier incompatible max lower 1.3439472010910107 min upper 1.1696697152490774
+nand2_1 A:RISE multiplier incompatible max lower 1.2861568463550648 min upper 1.1418588954451305
+nand2_1 A:FALL multiplier incompatible max lower 1.0973496407595331 min upper 0.9397426098797549
+nor2_1 B:RISE multiplier incompatible max lower 1.3183674065910018 min upper 1.141705531166623
+nor2_1 B:FALL multiplier incompatible max lower 1.071629682340684 min upper 0.8959669960483174
+nand3_1 A:RISE multiplier incompatible max lower 1.3972088594660994 min upper 1.1384710238703661
+nand3_1 A:FALL multiplier incompatible max lower 1.2544772095279224 min upper 1.0110825433070139
+nor3_1 C:RISE multiplier incompatible max lower 1.4430312703219976 min upper 1.1954346242893528
+nor3_1 C:FALL multiplier incompatible max lower 1.2317310825395544 min upper 0.953717190181712
+a21oi_1 B1:RISE multiplier incompatible max lower 1.3605236829555132 min upper 1.1702123559657323
+a21oi_1 B1:FALL multiplier incompatible max lower 1.5295474569953187 min upper 1.0495108634649293
+o21ai_1 B1:RISE multiplier incompatible max lower 1.8469140673134683 min upper 1.2919716341354033
+o21ai_1 B1:FALL multiplier incompatible max lower 1.1928344819240493 min upper 0.9748054387204365
+a22oi_1 B1:RISE multiplier incompatible max lower 1.6028063783340833 min upper 1.1966777027869475
+a22oi_1 B1:FALL multiplier incompatible max lower 1.7242734449730137 min upper 1.0641123567775908
+multiplier excluded for 20 of 20 arcs
+direction order reversal buf_1 3.19137 rise minus fall ps 1.151438 1.169476 vs table -3.2389
+direction order reversal nand3_1 3.32088 rise minus fall ps 3.529902 3.533563 vs table -0.9096
+direction order reversal nand3_1 22.0565 rise minus fall ps 12.589309 12.592688 vs table -7.3062
+direction order reversal nand3_1 146.494 rise minus fall ps 68.325516 68.329146 vs table -47.8085

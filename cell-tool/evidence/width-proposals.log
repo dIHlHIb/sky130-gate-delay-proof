@@ -1,0 +1,15 @@
+PROPOSAL 241503161 241790700 at_tick=266790700 records=1279 seconds=0.283526041 rss_B=2998272 footprint_B=2212152 file=demo/<temporary>/proposal.hd
+ACCEPT 241503161 241790700 dc_V=8.8828895703544e-16 gap=0.998753757723671 vmin=0 vmax=1.83153648911782 speed=4.07889746553074 max_rhoV=0.00181324131378236 max_signalV=0.0001 at_tick=266790700 records=1279 seconds=0.204984167 rss_B=2506752 footprint_B=1720632 file=demo/<temporary>/proposal.hd
+sky130_fd_sc_hd__inv_1 tt_025C_1v80 a:rise  -> y:fall slew_ps=10 load_fF=25.4232 bins=n98,p89
+PROVED [80.579987, 80.581155] ps  sha256=14b30313caa8e2e6d19af23692f0e31de16e109d35cc72d8f39427d11d7beb35
+Certificate demo/w650997.hd
+PROPOSAL 241503161 241790700 at_tick=266790700 records=1279 seconds=0.283175 rss_B=2981888 footprint_B=2195768 file=demo/<temporary>/proposal.hd
+ACCEPT 241503161 241790700 dc_V=8.882889576603e-16 gap=0.998753757747091 vmin=0 vmax=1.83153638900089 speed=4.07889042146355 max_rhoV=0.00181324172490886 max_signalV=0.0001 at_tick=266790700 records=1279 seconds=0.205275917 rss_B=2506752 footprint_B=1720632 file=demo/<temporary>/proposal.hd
+sky130_fd_sc_hd__inv_1 tt_025C_1v80 a:rise  -> y:fall slew_ps=10 load_fF=25.4232 bins=n98,p89
+PROVED [80.578896, 80.580063] ps  sha256=af496b69a3a85f00faae05d31b7e940e99aa5921e1833ba09b5cf395d31af838
+Certificate demo/w650999.hd
+PROPOSAL 242940856 243228395 at_tick=268228395 records=1284 seconds=0.282393958 rss_B=3031040 footprint_B=2244920 file=demo/<temporary>/proposal.hd
+ACCEPT 242940856 243228395 dc_V=8.88288625883413e-16 gap=0.998753757813699 vmin=0 vmax=1.83160023533107 speed=4.07863766900889 max_rhoV=0.00181317482852443 max_signalV=0.0001 at_tick=268228395 records=1284 seconds=0.206637 rss_B=2523136 footprint_B=1737016 file=demo/<temporary>/proposal.hd
+sky130_fd_sc_hd__inv_1 tt_025C_1v80 a:rise  -> y:fall slew_ps=10 load_fF=25.4232 bins=n89,p89
+PROVED [81.063837, 81.065059] ps  sha256=586e6483709cc70e6087029c534ed22edd460e61b47287cfc0188446038970ff
+Certificate demo/w651001.hd
