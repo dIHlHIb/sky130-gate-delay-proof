@@ -1,0 +1,17 @@
+SKY130 primitive TT models and high-density standard-cell data
+Copyright 2020 The SkyWater PDK Authors
+SPDX-License-Identifier: Apache-2.0
+
+The data directory contains unmodified copies with abbreviated file names.
+The Apache License, Version 2.0, is included in data/LICENSE.
+SOURCES.md names both repositories and the individual upstream files.
+The generated joint coefficient header and the two reordered test models
+are local modifications for calculation only. Their text marks the changes.
+Generated files are temporary and are not shipped as original SKY130 files.
+
+BSIM4.5.0 equation sources
+Copyright 2005 Regents of the University of California. All rights reserved.
+See SOURCES.md for authors and links. These C files are not distributed here.
+
+The SKY130 data license applies to the upstream material. The research
+code and documentation are under the MIT license in LICENSE.
